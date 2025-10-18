@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8"> <meta name="viewport"content="width=device-width, initial-scale=1.0">
+        <title>Log In</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"crossorigin="anonymous">
+    </head>
+    <style>
+        .LogInBox{
+        font-size: 30px;
+        }
+    </style>
+    <body>
+        <div class="container mt-3">
+            <div class = "text-center">
+                <h1 class="display-4">Log In</h1>
+            </div>
+        </div>
+        <div class="container mt-1">
+        <hr class="my-2">
+        <div class="LogInBox">
+          <div class = "jumbotron mt-4">
+            <div class = "text-center">
+              <form method = "POST">
+                <div class="form-group">
+                  <label for="Username">Username:</label>
+                  <p></p>
+                  <input type="text" id="Username" name="username">
+                </div>
+                <div class="form-group">
+                  <label for="Password">Password:</label>
+                    <p></p>
+                  <input type="password" id="Password" name="password">
+                </div>
+              <div class= mt-4>
+                <div class="d-flex justify-content-center">
+                    <a href ="{{url_for('passwordReset')}}" class="btn btn-primary" id="ForgotPassword">Forgotten Password?</a>
+                </div>
+              </div>
+              <div class= mt-4>
+                <a href ="{{url_for('register')}}" class="btn btn-primary">Register New Account</a>
+              </div>
+                  <div class= mt-4>
+                <button class="btn btn-primary" type = "submit">Log In</button>
+              </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+        </div>
+    </body>
+    </html>
